@@ -22,7 +22,7 @@
                 "STM32H723xx"
             ],
             "intelliSenseMode": "gcc-arm",
-            "compilerPath": "/usr/bin/arm-none-eabi-gcc",
+            "compilerPath": "/opt/arm-gnu-toolchain/bin/arm-none-eabi-gcc",
             "compilerArgs": [
                 "mcpu=cortex-m7",
                 "-mfpu=fpv5-d16",
@@ -30,7 +30,8 @@
                 "-mthumb"
             ],
             "cStandard": "c17",
-            "cppStandard": "c++17"
+            "cppStandard": "c++17",
+            "configurationProvider": "ms-vscode.makefile-tools"
         }
     ],
     "version": 4

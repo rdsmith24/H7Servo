@@ -1,7 +1,7 @@
 {
-    "cortex-debug.gdbPath": "/usr/bin/gdb-multiarch",
-    "cortex-debug.objdumpPath": "/usr/bin/arm-none-eabi-objdump",
-    "cortex-debug.openocdPath": "/usr/local/bin/openocd",
+    "cortex-debug.gdbPath": "/opt/arm-gnu-toolchain/bin/arm-none-eabi-gdb",
+    "cortex-debug.objdumpPath": "/opt/arm-gnu-toolchain/bin/arm-none-eabi-objdump",
+    "cortex-debug.openocdPath": "/opt/homebrew/bin/openocd",
     "terminal.integrated.fontSize": 16,
     "makefile.configureOnOpen": true,
     "serialmonitor.port": "/dev/ttyACM0",
