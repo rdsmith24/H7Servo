@@ -204,7 +204,7 @@ clean:
 # openocd
 #######################################
 flash: all
-	openocd -f /opt/homebrew/share/openocd/scripts/interface/stlink.cfg -f /opt/homebrew/share/openocd/scripts/target/stm32h7x.cfg \
+	openocd -f /usr/local/share/openocd/scripts/interface/stlink.cfg -f /usr/local/share/openocd/scripts/target/stm32h7x.cfg \
 	-c "program /Users/rdsmith/LocalSourceCode/H7Servo/build/H7Servo.elf verify reset exit"
 
 #######################################

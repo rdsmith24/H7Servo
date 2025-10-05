@@ -11,8 +11,8 @@
             "request": "launch",
             "type": "cortex-debug",
             "servertype": "openocd",
-            "configFiles": ["/opt/homebrew/share/openocd/scripts/interface/stlink.cfg",
-        "/opt/homebrew/share/openocd/scripts/target/stm32h7x.cfg"],
+            "configFiles": ["/usr/local/share/openocd/scripts/interface/stlink.cfg",
+        "/usr/local/share/openocd/scripts/target/stm32h7x.cfg"],
         "svdFile": "/Users/rdsmith/LocalSourceCode/H7Servo/STM32H723.svd",
         "liveWatch": {
         "enabled": true,
@@ -21,7 +21,7 @@
             "searchDir": [],
             "runToEntryPoint": "main",
             "preLaunchTask": "Build Flash",
-            "showDevDebugOutput": "none"
+            "showDevDebugOutput": "raw"
         }
     ]
 }
