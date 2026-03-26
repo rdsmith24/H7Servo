@@ -21,7 +21,7 @@
             "searchDir": [],
             "runToEntryPoint": "main",
             "preLaunchTask": "Build Flash",
-            "showDevDebugOutput": "raw"
+            "showDevDebugOutput": "vscode"
         }
     ]
 }
